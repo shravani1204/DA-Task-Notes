@@ -1,0 +1,272 @@
+1.Understanding data Analytics-
+
+Data Analytics is the process of collecting, cleaning, analyzing, and interpreting data to generate meaningful insights that help organizations make better decisions.
+
+
+2.Role of data Analyst-
+
+-To Collect Data 
+-To Clean Data 
+-Analyze the Data
+-Build Reports and Dashboards
+-Make Business Insights
+
+3.Data Analytics Lifecycle-
+
+-Data Collection
+-Data Cleaning
+-Data Processing
+-Data Analysis
+-Data Visualization
+-Decision Making
+
+4.Difference Between DA,DS,BI-
+     Data Analytics-               Data Science -               Business Intelligence-
+Analyzes historical data     Predicts future outcomes    Creates reports and dashboards
+Uses SQL, Excel, Power BI    Uses Machine Learning & AI  Uses Power BI, Tableau
+Answers business questions   Builds predictive models    Supports business decisions
+
+5.Types Of Analytics  -
+ 
+a)Descriptive Analytics -What happened? Example: Last month's sales report.
+b)Diagnostic Analytics -Why did it happen? Example: Why did sales decrease?
+c)Prdictive Analytics  -What is likely to happen? Example: Predicting next month's sales
+d)Prescriptive Analytics -What should be done? Example: Recommending actions to increase sales.
+
+6.How Organizations Use Data-
+Improve sales
+Reduce costs
+Understand customers
+Increase efficiency
+Support strategic decisions
+
+7.Common KPIs (Key Performance Indicators)-
+Revenue
+Profit
+Sales Growth
+Customer Retention Rate
+Customer Satisfaction Score
+Employee Turnover Rate
+
+8.Data-Driven Decision Making -
+Making decisions based on facts and data rather than assumptions or intuition.
+
+9.Structured vs Unstructured Data-
+
+Structured Data -
+Organized in rows and columns.
+Examples:Excel files,SQL databases
+
+Unstructured Data -
+Does not follow a predefined format.
+Examples:Images,Videos,Emails,Social media posts
+
+
+10.Common Data Sources-
+
+Databases
+Excel spreadsheets
+CRM systems
+ERP systems
+APIs
+Websites
+Social media platforms
+
+11.Identifying Business Problems -
+A business problem is a challenge affecting organizational performance.
+Example: "Sales are declining."
+
+Translating Business Requirements into Analytical Questions
+Business Requirement: "Improve sales."
+
+Analytical Question: "Which products and regions have the lowest sales?"
+
+
+12.Key Business Domains -
+Finance
+Focuses on:Revenue,Profit,Budgeting
+
+Human Resources (HR)
+Focuses on:Employee performance,Employee retention
+
+Sales
+Focuses on:Sales targets,Product performance,
+
+Marketing
+Focuses on:Campaign effectiveness,Customer acquisition
+
+Operations
+Focuses on:Process efficiency,Resource utilization
+
+13.Defining KPIs -
+KPIs measure progress toward business goals.
+Example: Goal: Increase sales
+KPI: Monthly Revenue
+
+Measuring Business Performance-
+
+Methods include:
+-Revenue Growth
+-Profit Margin
+-Customer Satisfaction
+-Market Share
+
+Creating Actionable Recommendations
+
+Recommendations should be practical and data-driven.
+Example: If sales are low:
+-Increase marketing efforts
+-Offer discounts
+-Improve customer engagement
+
+
+
+14.Population -
+The complete group being studied.
+Example: All students in a college.
+
+15.Sample -
+A subset of the population.
+Example: 100 students selected from the college.
+
+16.Mean (Average) -
+Formula:
+Mean = Sum of Values / Number of Values
+Example:
+10, 20, 30
+Mean = (10+20+30)/3 = 20
+
+17.Median -
+The middle value after sorting the data.
+Example:
+10, 20, 30
+Median = 20
+
+18.Mode -
+The value that appears most frequently.
+Example:
+10, 10, 20
+Mode = 10
+
+19.Variance -
+Measures how spread out the data points are from the mean.
+
+20.Standard Deviation -
+Measures the average distance of data points from the mean.
+
+21.Probability -
+The likelihood of an event occurring.
+Example: Probability of getting Head in a coin toss = 1/2
+
+22.Probability Distribution -
+Shows how probabilities are distributed across possible outcomes.
+
+23.Normal Distribution  -
+A bell-shaped distribution commonly found in real-world data.
+Characteristics:
+Symmetrical
+Mean = Median = Mode
+
+24.Correlation -
+Measures the relationship between two variables.
+Types:
+Positive Correlation
+Negative Correlation
+No Correlation
+
+25.Covariance  -
+Indicates how two variables change together.
+
+26.Confidence Interval -
+A range within which the true population value is expected to lie.
+
+27.Hypothesis Testing  -
+A statistical method used to test assumptions about data.
+
+28.P-Value  -
+Measures the significance of results.
+Rule:
+P-value < 0.05 → Significant
+P-value > 0.05 → Not Significant
+
+29.A/B Testing -
+Compares two versions to determine which performs better.
+Example: Website Version A vs Version B
+
+30.Regression Basics -
+Used to predict one variable based on another.
+Example: Advertising Spend → Sales
+
+31.Statistical Analysis in Business -
+Used for:
+Forecasting
+Customer analysis
+Risk assessment
+Performance measurement
+
+32.Excel Interface-
+Main components:
+Workbook
+Worksheet
+Rows
+Columns
+Ribbon
+
+33.Organizing and Formatting Data -
+Create tables
+Apply formatting
+Maintain consistency
+
+34.Sorting and Filtering Data  -
+Sort
+Arrange data:
+A to Z
+Z to A
+
+35.Filter -
+Display specific records based on criteria.
+
+36.Data Validation -
+Restricts user input and improves data quality.
+Example: Dropdown lists
+
+37.IF Function -
+Excel Formula
+=IF(A1>50,"Pass","Fail")
+
+38.SUMIF Function -
+Excel Formula
+=SUMIF(A:A,"Laptop",B:B)
+Adds values that meet a specific condition.
+
+39.COUNTIF Function -
+Excel Formula
+=COUNTIF(A:A,"Laptop")
+Counts cells that meet a condition.
+
+40.VLOOKUP Function -
+Excel Formula
+=VLOOKUP(101,A:B,2,FALSE)
+Searches vertically for a value.
+
+41.XLOOKUP Function -
+Excel Formula
+=XLOOKUP(101,A:A,B:B)
+Modern replacement for VLOOKUP.
+
+42.INDEX and MATCH -
+Excel Formula
+=INDEX(B:B,MATCH(101,A:A,0))
+Flexible alternative to VLOOKUP.
+
+43.Conditional Formatting -
+Automatically formats cells based on conditions.
+Example: Sales > 10000 → Highlight cell
+
+44.Pivot Tables -
+Used to summarize and analyze large datasets.
+Benefits:
+Quick analysis
+Data summarization
+Trend identification
+Example: Region-wise Sales Summary
